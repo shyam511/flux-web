@@ -124,9 +124,10 @@ th { width: 38%; padding-right: 16px; font-weight: 500; color: var(--soft); }
 .prose h3 + .sub { margin: 0; }
 
 /* Contact */
-.contact h2 + p, .contact p + p { margin-top: 14px; }
-.contact .btn { margin-top: 10px; }
-.contact .who { margin-top: 28px; color: var(--soft); }
+.contact h2 + p, .contact p + p { margin-top: 12px; }
+.contact .who { color: var(--soft); }
+.contact p.go1 { margin-top: 28px; }
+.contact .go1 + .who { margin-top: 12px; font-size: 15px; }
 .mail { font-weight: 500; font-size: 22px; }
 
 /* Footer */
@@ -208,3 +209,4 @@ th { width: 38%; padding-right: 16px; font-weight: 500; color: var(--soft); }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 .two.contact table { margin-top: 24px; }
+@media (max-width: 1023px) { .contact > div + div { margin-top: 24px; } }
